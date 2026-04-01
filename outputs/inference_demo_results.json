@@ -1,0 +1,92 @@
+[
+  {
+    "patient_id": "NIG-SCD-0042",
+    "timestamp": "01/04/2026 06:48",
+    "predicted_class": "VOC",
+    "risk_level": "CRITICAL",
+    "probabilities": {
+      "Stable": 0.0011,
+      "VOC": 0.9915,
+      "Mimic": 0.0074
+    },
+    "voc_alert_triggered": true,
+    "sms_alert": "[SCD-ALERT] NIG-SCD-0042 | RISK:CRITICAL | VOC:99% | Oxygen saturation critically low at 87.5% | 01/04/2026 06:48",
+    "risk_factors": [
+      {
+        "factor": "SpO2",
+        "severity": "CRITICAL",
+        "detail": "Oxygen saturation critically low at 87.5%"
+      },
+      {
+        "factor": "Pain Score",
+        "severity": "CRITICAL",
+        "detail": "Severe pain: 9/10"
+      },
+      {
+        "factor": "Temperature",
+        "severity": "HIGH",
+        "detail": "Fever detected: 39.1\u00b0C"
+      },
+      {
+        "factor": "Heart Rate",
+        "severity": "HIGH",
+        "detail": "Tachycardia: 118 bpm"
+      },
+      {
+        "factor": "WBC",
+        "severity": "HIGH",
+        "detail": "Leukocytosis: 17.8 \u00d710\u00b3/\u00b5L"
+      }
+    ],
+    "recommendation": "IMMEDIATE ACTION: Initiate VOC management protocol. IV fluids, analgesia (WHO pain ladder), oxygen supplementation if SpO2<94%. Monitor every 2 hours. Escalate to haematology if no improvement in 4 hours.",
+    "expected": "EXPECTED: Active VOC"
+  },
+  {
+    "patient_id": "NIG-SCD-0107",
+    "timestamp": "01/04/2026 06:48",
+    "predicted_class": "Mimic",
+    "risk_level": "MODERATE",
+    "probabilities": {
+      "Stable": 0.0005,
+      "VOC": 0.0045,
+      "Mimic": 0.995
+    },
+    "voc_alert_triggered": false,
+    "sms_alert": "[SCD-ALERT] NIG-SCD-0107 | RISK:MODERATE | Possible mimic. Rule out malaria/typhoid. Composite sickling stress elevated: 4.78 | 01/04/2026 06:48",
+    "risk_factors": [
+      {
+        "factor": "Sickling Stress",
+        "severity": "HIGH",
+        "detail": "Composite sickling stress elevated: 4.78"
+      },
+      {
+        "factor": "Pain Score",
+        "severity": "MODERATE",
+        "detail": "Moderate pain: 6/10"
+      },
+      {
+        "factor": "Hydration",
+        "severity": "MODERATE",
+        "detail": "Patient assessed as dehydrated"
+      }
+    ],
+    "recommendation": "INVESTIGATE MIMICS: Order malaria RDT + thick film. Check typhoid serology if fever >5 days. Do not initiate VOC protocol until SCD confirmed as primary cause. Recheck SpO2 and temperature in 2 hours.",
+    "expected": "EXPECTED: Mimic"
+  },
+  {
+    "patient_id": "NIG-SCD-0218",
+    "timestamp": "01/04/2026 06:48",
+    "predicted_class": "Stable",
+    "risk_level": "LOW",
+    "probabilities": {
+      "Stable": 0.9967,
+      "VOC": 0.0008,
+      "Mimic": 0.0025
+    },
+    "voc_alert_triggered": false,
+    "sms_alert": "[SCD-ALERT] NIG-SCD-0218 | RISK:LOW | Stable. Routine monitoring. VOC prob:0% | 01/04/2026 06:48",
+    "risk_factors": [],
+    "recommendation": "ROUTINE MONITORING: Patient appears stable. Continue hydroxyurea if prescribed. Encourage oral hydration. Educate on VOC triggers. Scheduled follow-up in 2\u20134 weeks.",
+    "expected": "EXPECTED: Stable"
+  }
+]
